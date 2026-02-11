@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Be My Valentine 💘</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient background -->
+  <div class="bg">
+    <div class="glow g1"></div>
+    <div class="glow g2"></div>
+    <div class="glow g3"></div>
+    <canvas id="stars"></canvas>
+    <div id="floatLayer" aria-hidden="true"></div>
+  </div>
+
+  <main class="wrap">
+    <header class="topbar">
+      <div class="pill">
+        <span class="dot"></span>
+        <span id="datePill">Feb 14 • Valentine Mode</span>
+      </div>
+
+      <div class="controls">
+        <button class="iconBtn" id="musicBtn" type="button" aria-label="Toggle music">
+          <span class="icon">♪</span>
+          <span class="label">Music</span>
+        </button>
+        <button class="iconBtn" id="sparkleBtn" type="button" aria-label="More sparkle">
+          <span class="icon">✦</span>
+          <span class="label">Sparkle</span>
+        </button>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="hero">
+        <div class="heroText">
+          <h1>
+            <span class="small">Hey <span id="herName">Melissa</span>…</span>
+            <span class="big">I made this just for you.</span>
+          </h1>
+
+          <p class="sub">
+            <!-- I wanted this to feel like a <b>mini movie trailer</b> for us 😌 -->
+          </p>
+
+          <div class="typeBox" role="status" aria-live="polite">
+            <span class="typeLabel">Reasons I’m obsessed with you:</span>
+            <span id="typewriter" class="typewriter"></span>
+            <span class="caret" aria-hidden="true"></span>
+          </div>
+
+          <div class="quickStats">
+            <div class="stat">
+              <div class="statNum" id="daysTogether">∞</div>
+              <div class="statLabel">Days of us being us</div>
+            </div>
+            <div class="stat">
+              <div class="statNum" id="smilesCount">10,000+</div>
+              <div class="statLabel">Smiles you’ve caused</div>
+            </div>
+            <div class="stat">
+              <div class="statNum" id="loveLevel">MAX</div>
+              <div class="statLabel">Love level</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="heroFrame">
+          <div class="frameGlow"></div>
+          <div class="frame">
+            <!-- Swap this with a real photo if you want -->
+            <div class="photoPlaceholder">
+              <div class="phTitle">Add a photo of you two</div>
+              <div class="phHint">Optional: replace <b>photo.jpg</b> in this folder</div>
+            </div>
+            <img id="photo" src="photo.jpg" alt="" />
+            <div class="badgeLove">Made with love 💖</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="story">
+        <h2>Before I ask…</h2>
+        <p>
+          just know I’m only for you - forever
+        </p>
+
+        <div class="chips">
+          <span class="chip">🫶 <b>Safe</b> with you</span>
+          <span class="chip">😂 <b>Laugh</b> with you</span>
+          <span class="chip">🏡 <b>Home</b> is you</span>
+          <span class="chip">✨ <b>Better</b> with you</span>
+        </div>
+      </div>
+
+      <div class="ask">
+        <h2 class="askTitle">So… will you be my Valentine?</h2>
+        <p class="askSub">Choose wisely (the “No” button has anxiety).</p>
+
+        <div class="btnRow" id="btnRow">
+          <button class="btn yes" id="yesBtn" type="button">YES 💘</button>
+          <button class="btn no" id="noBtn" type="button">No</button>
+        </div>
+
+        <!-- <div class="miniNote">
+          Tip: If you want, edit the name at the top in <code>script.js</code>.
+        </div> -->
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>
+        <!-- PS: If you said “wow”… mission accomplished 😌 -->
+      </span>
+      <span class="sig">— from <span id="yourName">Karol</span></span>
+    </footer>
+  </main>
+
+  <!-- Celebration modal -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modalCard">
+      <div class="modalTop">
+        <div class="modalTitle" id="modalTitle">WE DID IT 💖</div>
+        <button class="xBtn" id="closeModal" aria-label="Close">✕</button>
+      </div>
+      <p class="modalMsg" id="modalMsg">
+        Okay so like… you really just made my whole day. <br/>
+        Screenshot this and send it to me 😌
+      </p>
+
+      <div class="modalBtns">
+        <button class="btn ghost" id="shareBtn" type="button">Copy a cute message</button>
+        <button class="btn yes" id="againBtn" type="button">Replay the celebration ✨</button>
+      </div>
+    </div>
+  </div>
+
+  <canvas id="confetti"></canvas>
+
+  <!-- Optional: add your own mp3 named song.mp3 in this folder -->
+  <audio id="song" src="Fantasia - When I See U.mp3" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
